@@ -39,7 +39,8 @@ class LocalStorage:
 
 class GCSStorage:
     def __init__(self, bucket: str):
-        from google.cloud import storage  # imported lazily: not needed locally
+        # imported lazily: not needed locally
+        from google.cloud import storage 
 
         self.bucket = storage.Client().bucket(bucket)
 
