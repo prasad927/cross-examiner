@@ -47,7 +47,7 @@ class DocStatus(enum.StrEnum):
 class Priority(enum.StrEnum):
     urgent = "urgent"
     normal = "normal"
-    low = "low"
+    bulk = "bulk"
 
 
 class Batch(Base):
